@@ -1,0 +1,489 @@
+fileFormatVersion: 2
+guid: edbe31cb4e5eb3a4590b81e6fd81c6a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3574619639268885401
+    second: meteorSpritesheet_0
+  - first:
+      213: -3675170198152769595
+    second: meteorSpritesheet_1
+  - first:
+      213: 649922127932271550
+    second: meteorSpritesheet_2
+  - first:
+      213: 149815480808460165
+    second: meteorSpritesheet_3
+  - first:
+      213: 8630070196598806341
+    second: meteorSpritesheet_4
+  - first:
+      213: 8985895511579119465
+    second: meteorSpritesheet_5
+  - first:
+      213: -5917470486119586078
+    second: meteorSpritesheet_6
+  - first:
+      213: 7103328730534711227
+    second: meteorSpritesheet_7
+  - first:
+      213: -7891704732236808773
+    second: meteorSpritesheet_8
+  - first:
+      213: 6533463345500745001
+    second: meteorSpritesheet_9
+  - first:
+      213: -4694480548937663987
+    second: meteorSpritesheet_10
+  - first:
+      213: -5630901512889281431
+    second: meteorSpritesheet_11
+  - first:
+      213: 3413495721504303768
+    second: meteorSpritesheet_12
+  - first:
+      213: -8864520407883151270
+    second: meteorSpritesheet_13
+  - first:
+      213: 4820681797340882018
+    second: meteorSpritesheet_14
+  - first:
+      213: 1923490473421499658
+    second: meteorSpritesheet_15
+  - first:
+      213: -4288124858177435184
+    second: meteorSpritesheet_16
+  - first:
+      213: 1012527547885513817
+    second: meteorSpritesheet_17
+  - first:
+      213: -2213211295342984921
+    second: meteorSpritesheet_18
+  - first:
+      213: 93307481636597413
+    second: meteorSpritesheet_19
+  - first:
+      213: -8538017046408723798
+    second: meteorSpritesheet_20
+  - first:
+      213: 3504058965870978067
+    second: meteorSpritesheet_21
+  - first:
+      213: -795312332795829091
+    second: meteorSpritesheet_22
+  - first:
+      213: -8952402734196326873
+    second: meteorSpritesheet_23
+  - first:
+      213: -5322676137193286195
+    second: meteorSpritesheet_24
+  - first:
+      213: -4334053734439331250
+    second: meteorSpritesheet_25
+  - first:
+      213: -7676362303633989720
+    second: meteorSpritesheet_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: meteorSpritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993c1cd6f999b9130800000000000000
+      internalID: 3574619639268885401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1152
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf800a3d2c2ffcc0800000000000000
+      internalID: -3675170198152769595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 1152
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebba11f5bbcf40900800000000000000
+      internalID: 649922127932271550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f4173d260441200800000000000000
+      internalID: 149815480808460165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 768
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54715f6ae1b24c770800000000000000
+      internalID: 8630070196598806341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 768
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f4374cb5054bc70800000000000000
+      internalID: 8985895511579119465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6ebf9e1fbe0eda0800000000000000
+      internalID: -5917470486119586078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 384
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf095a68d7149260800000000000000
+      internalID: 7103328730534711227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 384
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd71caab580b7290800000000000000
+      internalID: -7891704732236808773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d6b950c468baa50800000000000000
+      internalID: 6533463345500745001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 0
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0af69b20dad9deb0800000000000000
+      internalID: -4694480548937663987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: meteorSpritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 0
+        width: 341
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964560768e40bd1b0800000000000000
+      internalID: -5630901512889281431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 15e3e6d896cb7214dbc544e50befc16a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":4.0},"gridSpriteSize":{"x":341.0,"y":384.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      meteorSpritesheet_0: 3574619639268885401
+      meteorSpritesheet_1: -3675170198152769595
+      meteorSpritesheet_10: -4694480548937663987
+      meteorSpritesheet_11: -5630901512889281431
+      meteorSpritesheet_2: 649922127932271550
+      meteorSpritesheet_3: 149815480808460165
+      meteorSpritesheet_4: 8630070196598806341
+      meteorSpritesheet_5: 8985895511579119465
+      meteorSpritesheet_6: -5917470486119586078
+      meteorSpritesheet_7: 7103328730534711227
+      meteorSpritesheet_8: -7891704732236808773
+      meteorSpritesheet_9: 6533463345500745001
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

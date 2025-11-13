@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: 8eac60086b9b79943a80b7fa519da70c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3487822322201126271
+    second: VelociraptorSpritesheet_0
+  - first:
+      213: -3765456872579219129
+    second: VelociraptorSpritesheet_1
+  - first:
+      213: -2950109882186586058
+    second: VelociraptorSpritesheet_2
+  - first:
+      213: -5250772471386610060
+    second: VelociraptorSpritesheet_3
+  - first:
+      213: -1596721872941793212
+    second: VelociraptorSpritesheet_4
+  - first:
+      213: 4686928641100387671
+    second: VelociraptorSpritesheet_5
+  - first:
+      213: -4716336451195211215
+    second: VelociraptorSpritesheet_6
+  - first:
+      213: 2644367774435761371
+    second: VelociraptorSpritesheet_7
+  - first:
+      213: -7181496594568122251
+    second: VelociraptorSpritesheet_8
+  - first:
+      213: 6910115048695919736
+    second: VelociraptorSpritesheet_9
+  - first:
+      213: 6200696723554287940
+    second: VelociraptorSpritesheet_10
+  - first:
+      213: -2843955808975202473
+    second: VelociraptorSpritesheet_11
+  - first:
+      213: -1554053167374033851
+    second: VelociraptorSpritesheet_12
+  - first:
+      213: 5689124788858297851
+    second: VelociraptorSpritesheet_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 201
+        width: 117
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5193649, y: 0.49999982}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75e97a3ceb376030800000000000000
+      internalID: 3487822322201126271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 201
+        width: 151
+        height: 79
+      alignment: 9
+      pivot: {x: 0.43, y: 0.49999982}
+      border: {x: 7, y: 0, z: 30, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741ccd4bce86ebbc0800000000000000
+      internalID: -3765456872579219129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 201
+        width: 151
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5204676, y: 0.49999982}
+      border: {x: 19, y: 0, z: 19, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63826e741ba1f07d0800000000000000
+      internalID: -2950109882186586058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 201
+        width: 143
+        height: 79
+      alignment: 9
+      pivot: {x: 0.624372, y: 0.49999982}
+      border: {x: 28, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476e99ec1428127b0800000000000000
+      internalID: -5250772471386610060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 201
+        width: 151
+        height: 79
+      alignment: 9
+      pivot: {x: 0.66, y: 0.5}
+      border: {x: 38, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44045369aed47d9e0800000000000000
+      internalID: -1596721872941793212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 152
+        height: 88
+      alignment: 9
+      pivot: {x: 0.41, y: 0.5}
+      border: {x: 4, y: 0, z: 34, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755946444c05b0140800000000000000
+      internalID: 4686928641100387671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 102
+        width: 150
+        height: 85
+      alignment: 9
+      pivot: {x: 0.46, y: 0.5}
+      border: {x: 15, y: 0, z: 25, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13278416cf43c8eb0800000000000000
+      internalID: -4716336451195211215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 102
+        width: 151
+        height: 85
+      alignment: 9
+      pivot: {x: 0.42, y: 0.5}
+      border: {x: 0, y: 0, z: 22, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcdbbafa7ea2b420800000000000000
+      internalID: 2644367774435761371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 102
+        width: 141
+        height: 85
+      alignment: 9
+      pivot: {x: 0.55, y: 0.5}
+      border: {x: 23, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570f61d75e2365c90800000000000000
+      internalID: -7181496594568122251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 101
+        width: 111
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874f9928609a5ef50800000000000000
+      internalID: 6910115048695919736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 151
+        height: 93
+      alignment: 9
+      pivot: {x: 0.39, y: 0.5}
+      border: {x: 0, y: 0, z: 38, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441c16f31dc4d0650800000000000000
+      internalID: 6200696723554287940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1
+        width: 151
+        height: 93
+      alignment: 9
+      pivot: {x: 0.38, y: 0.5}
+      border: {x: 0, y: 0, z: 27, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757df19724d3888d0800000000000000
+      internalID: -2843955808975202473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1
+        width: 151
+        height: 93
+      alignment: 9
+      pivot: {x: 0.42, y: 0.5}
+      border: {x: 11, y: 0, z: 19, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c9994c0e4ee6ae0800000000000000
+      internalID: -1554053167374033851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VelociraptorSpritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1
+        width: 141
+        height: 93
+      alignment: 9
+      pivot: {x: 0.63, y: 0.5}
+      border: {x: 30, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd94ca6ad4d3fe40800000000000000
+      internalID: 5689124788858297851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f9bbbb64fc29bec498c24d51788b16fa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":3.0},"gridSpriteSize":{"x":151.0,"y":93.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      VelociraptorSpritesheet_0: 3487822322201126271
+      VelociraptorSpritesheet_1: -3765456872579219129
+      VelociraptorSpritesheet_10: 6200696723554287940
+      VelociraptorSpritesheet_11: -2843955808975202473
+      VelociraptorSpritesheet_12: -1554053167374033851
+      VelociraptorSpritesheet_13: 5689124788858297851
+      VelociraptorSpritesheet_2: -2950109882186586058
+      VelociraptorSpritesheet_3: -5250772471386610060
+      VelociraptorSpritesheet_4: -1596721872941793212
+      VelociraptorSpritesheet_5: 4686928641100387671
+      VelociraptorSpritesheet_6: -4716336451195211215
+      VelociraptorSpritesheet_7: 2644367774435761371
+      VelociraptorSpritesheet_8: -7181496594568122251
+      VelociraptorSpritesheet_9: 6910115048695919736
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
